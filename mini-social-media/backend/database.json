@@ -1,0 +1,148 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "username": "john_doe",
+      "email": "john@example.com",
+      "password": "password123",
+      "created_at": "2026-03-30T09:59:05.806Z"
+    },
+    {
+      "id": 2,
+      "username": "jane_smith",
+      "email": "jane@example.com",
+      "password": "password123",
+      "created_at": "2026-03-30T09:59:05.807Z"
+    },
+    {
+      "id": 3,
+      "username": "tech_guru",
+      "email": "tech@example.com",
+      "password": "password123",
+      "created_at": "2026-03-30T09:59:05.807Z"
+    },
+    {
+      "id": 4,
+      "username": "sanjana",
+      "email": "sanjanamudike@gmail.com",
+      "password": "123456",
+      "created_at": "2026-03-31T12:55:40.457Z"
+    }
+  ],
+  "posts": [
+    {
+      "id": 1,
+      "user_id": 1,
+      "content": "Hello world! This is my first post on this mini social media app.",
+      "created_at": "2026-03-30T09:59:05.807Z"
+    },
+    {
+      "id": 2,
+      "user_id": 2,
+      "content": "Just joined this awesome platform!",
+      "created_at": "2026-03-30T09:59:05.807Z"
+    },
+    {
+      "id": 3,
+      "user_id": 3,
+      "content": "Learning Node.js and Express is really fun.",
+      "created_at": "2026-03-30T09:59:05.807Z"
+    }
+  ],
+  "comments": [
+    {
+      "id": 1,
+      "user_id": 2,
+      "post_id": 1,
+      "comment": "Welcome, John!",
+      "created_at": "2026-03-30T09:59:05.807Z"
+    },
+    {
+      "id": 2,
+      "user_id": 1,
+      "post_id": 2,
+      "comment": "Glad to have you here Jane.",
+      "created_at": "2026-03-30T09:59:05.807Z"
+    },
+    {
+      "id": 3,
+      "user_id": 2,
+      "post_id": 3,
+      "comment": "I agree! Backend logic is interesting.",
+      "created_at": "2026-03-30T09:59:05.807Z"
+    },
+    {
+      "id": 4,
+      "user_id": 1,
+      "post_id": 1,
+      "comment": "welcome",
+      "created_at": "2026-03-30T10:05:03.576Z"
+    },
+    {
+      "id": 5,
+      "user_id": 1,
+      "post_id": 2,
+      "comment": "hii",
+      "created_at": "2026-03-30T10:05:20.002Z"
+    }
+  ],
+  "likes": [
+    {
+      "id": 1,
+      "user_id": 2,
+      "post_id": 1,
+      "created_at": "2026-03-30T09:59:05.807Z"
+    },
+    {
+      "id": 2,
+      "user_id": 3,
+      "post_id": 1,
+      "created_at": "2026-03-30T09:59:05.807Z"
+    },
+    {
+      "id": 4,
+      "user_id": 1,
+      "post_id": 1,
+      "created_at": "2026-03-30T10:04:05.661Z"
+    },
+    {
+      "id": 5,
+      "user_id": 1,
+      "post_id": 2,
+      "created_at": "2026-03-30T10:04:06.998Z"
+    },
+    {
+      "id": 6,
+      "user_id": 1,
+      "post_id": 3,
+      "created_at": "2026-03-30T10:04:10.176Z"
+    }
+  ],
+  "followers": [
+    {
+      "id": 1,
+      "follower_id": 2,
+      "following_id": 1,
+      "created_at": "2026-03-30T09:59:05.807Z"
+    },
+    {
+      "id": 2,
+      "follower_id": 3,
+      "following_id": 1,
+      "created_at": "2026-03-30T09:59:05.807Z"
+    },
+    {
+      "id": 3,
+      "follower_id": 1,
+      "following_id": 2,
+      "created_at": "2026-03-30T09:59:05.807Z"
+    }
+  ],
+  "_counters": {
+    "users": 5,
+    "posts": 4,
+    "comments": 6,
+    "likes": 8,
+    "followers": 4
+  }
+}

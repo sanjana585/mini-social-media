@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mini Social Media - Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav>
+        <a href="dashboard.html" class="logo">Mini Social Media</a>
+        <div class="nav-links">
+            <!-- Populated by JS -->
+        </div>
+    </nav>
+
+    <div class="container">
+        <!-- Create Post -->
+        <div class="post-create">
+            <textarea id="postContent" placeholder="What's on your mind?"></textarea>
+            <button class="btn" onclick="createPost()">Post</button>
+        </div>
+
+        <!-- Feed Container -->
+        <div id="postsContainer">
+            <!-- Posts loaded here via JS -->
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            requireAuth();
+            loadPosts();
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mini Social Media - Profile</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav>
+        <a href="dashboard.html" class="logo">Mini Social Media</a>
+        <div class="nav-links">
+            <!-- Populated by JS -->
+        </div>
+    </nav>
+
+    <div class="container">
+        <!-- Profile Header -->
+        <div class="profile-header" id="profileHeader">
+            <h2 id="profileUsername">@username</h2>
+            <p id="profileEmail">user@example.com</p>
+            
+            <div class="profile-stats">
+                <div class="stat">
+                    <span id="followersCount">0</span>
+                    Followers
+                </div>
+                <div class="stat">
+                    <span id="followingCount">0</span>
+                    Following
+                </div>
+            </div>
+
+            <div id="followBtnContainer">
+                <!-- Follow button dynamically rendered -->
+            </div>
+        </div>
+
+        <!-- User's Posts Container -->
+        <h2>Recent Posts</h2>
+        <div id="profilePosts" style="margin-top: 1rem;">
+            <!-- Posts loaded here via JS -->
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            loadProfile();
+        });
+    </script>
+</body>
+</html>
